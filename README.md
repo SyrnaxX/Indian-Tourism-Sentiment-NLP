@@ -1,4 +1,4 @@
-# 🇮🇳 General Indian Tourism Sentiment Analysis
+# General Indian Tourism Sentiment Analysis
 
 A standalone NLP project analyzing general Indian tourist reviews. This serves as a foundational baseline for the larger **WanderWise AI** platform.
 
